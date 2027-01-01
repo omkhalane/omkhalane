@@ -78,11 +78,14 @@ Only merged pull requests in repositories outside my own account and organizatio
 
 ## Activity
 
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/omkhalane"><img src="https://ghchart.xqsit94.in/dark:default/omkhalane" alt="Daily GitHub contributions for omkhalane" width="100%" /></a>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/omkhalane"><img src="https://github-readme-activity-graph.vercel.app/graph?username=omkhalane&theme=github-compact&hide_border=true&area=true&custom_title=Daily%20GitHub%20Commit%20Activity" alt="Daily GitHub commit activity for omkhalane" width="100%" /></a>
 
 ## Sponsor
 
-<a target="_blank" rel="noopener noreferrer" href="https://razorpay.me/@omkhalane"><img src="https://img.shields.io/badge/Sponsor%20via-Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white" alt="Sponsor via Razorpay" /></a>
+<p align="left">
+  <a target="_blank" rel="noopener noreferrer" href="https://razorpay.me/@omkhalane"><img src="https://img.shields.io/badge/Razorpay-Sponsor-0C2451?style=for-the-badge&logo=razorpay&logoColor=white" alt="Sponsor via Razorpay" /></a>
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/sponsors/omkhalane"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor via GitHub Sponsors" /></a>
+</p>
 
 ## Connect
 
