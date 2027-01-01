@@ -5,7 +5,7 @@ import "@thilakbhat/heatmap-ui/styles.css";
 
 type Contribution = { date: string; count: number };
 const USER = "omkhalane";
-const COLORS = ["#0e4429", "#006d32", "#26a641", "#39d353"];
+const COLORS = ["#39d353", "#26a641", "#006d32", "#0e4429"];
 const EMPTY = "#242321";
 const DAY = 86400000;
 const today = () => new Date().toISOString().slice(0, 10);
