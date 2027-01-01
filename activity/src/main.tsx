@@ -45,7 +45,7 @@ function App() {
     const total = selected.reduce((n,d) => n+d.count,0);
     const active = selected.filter(d => d.count>0).length;
     let streak=0,longest=0,peak=0;
-    selected.forEach((d,i) => { if(d.count){streak = i===0 || selected[i-1].count===0 ? 1 : streak+1; longest=Math.max(longest,streak);} else streak=0; peak=Math.max(peak,d.count); });
+    selected.forEach((d,i) => { if(d.value>0){streak = i===0 || selected[i-1].value===0 ? 1 : streak+1; longest=Math.max(longest,streak);} else streak=0; peak=Math.max(peak,d.count); });
     return {total,active,longest,peak};
   },[days,from,to]);
 
