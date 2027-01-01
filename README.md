@@ -23,7 +23,7 @@ I build web scrapers, custom data extraction systems, and data pipelines — col
 
 ## Work
 
-### [OpenApplyBot](https://github.com/OpenApplyBot/jobs) <img src="https://img.shields.io/badge/Partially%20maintained-yellow?style=flat-square" alt="Partially maintained" /> <img src="https://img.shields.io/github/stars/OpenApplyBot/jobs?style=flat-square" alt="GitHub stars" />
+### <img src="https://openapplybot.pages.dev/favicon.ico" width="20" height="20" alt="OpenApplyBot" /> [OpenApplyBot](https://github.com/OpenApplyBot/jobs) <img src="https://img.shields.io/badge/Partially%20maintained-yellow?style=flat-square" alt="Partially maintained" /> <img src="https://img.shields.io/github/stars/OpenApplyBot/jobs?style=flat-square" alt="GitHub stars" />
 
 Job-data collection and discovery platform with employer career-page scrapers, a normalized job catalog, and search APIs.
 
@@ -34,7 +34,7 @@ Job-data collection and discovery platform with employer career-page scrapers, a
 
 [Repository](https://github.com/OpenApplyBot/jobs) · [Live site](https://openapplybot.pages.dev)
 
-### [Eventio](https://github.com/omkhalane/eventio) <img src="https://img.shields.io/badge/Partially%20maintained-yellow?style=flat-square" alt="Partially maintained" /> <img src="https://img.shields.io/github/stars/omkhalane/eventio?style=flat-square" alt="GitHub stars" />
+### <img src="https://www.event-io.me/favicon.ico" width="20" height="20" alt="Eventio" /> [Eventio](https://github.com/omkhalane/eventio) <img src="https://img.shields.io/badge/Partially%20maintained-yellow?style=flat-square" alt="Partially maintained" /> <img src="https://img.shields.io/github/stars/omkhalane/eventio?style=flat-square" alt="GitHub stars" />
 
 Developer-event aggregator collecting hackathons, coding contests, hiring challenges, and tech events from 70+ platforms.
 
