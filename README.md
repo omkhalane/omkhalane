@@ -78,7 +78,9 @@ Only merged pull requests in repositories outside my own account and organizatio
 
 ## Activity
 
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/omkhalane"><img src="https://github-readme-activity-graph.vercel.app/graph?username=omkhalane&theme=github-compact&hide_border=true&area=true&custom_title=Daily%20GitHub%20Commit%20Activity" alt="Daily GitHub commit activity for omkhalane" width="100%" /></a>
+[![Daily GitHub contributions](https://omkhalane-activity.pages.dev/activity.svg)](https://omkhalane-activity.pages.dev/)
+
+[Open interactive activity calendar ↗](https://omkhalane-activity.pages.dev/)
 
 ## Sponsor
 
