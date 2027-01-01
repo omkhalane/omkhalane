@@ -18,12 +18,12 @@ I build web scrapers, custom data extraction systems, and data pipelines — col
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/CLI-111111?style=for-the-badge&logo=gnubash&logoColor=white" alt="CLI" />
-  <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS" />
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
 </p>
 
 ## Work
 
-### <img src="https://openapplybot.pages.dev/favicon.ico" width="20" height="20" alt="OpenApplyBot" /> <a href="https://github.com/OpenApplyBot/jobs" target="_blank" rel="noopener noreferrer">OpenApplyBot</a> <img src="https://img.shields.io/badge/Partially%20maintained-yellow?style=flat-square" alt="Partially maintained" /> <img src="https://img.shields.io/github/stars/OpenApplyBot/jobs?style=flat-square" alt="GitHub stars" />
+### <img src="https://openapplybot.pages.dev/favicon.ico" width="20" height="20" alt="OpenApplyBot" /> <a href="https://github.com/OpenApplyBot/jobs" target="_blank" rel="noopener noreferrer">OpenApplyBot</a> ![maintenance-status](https://img.shields.io/badge/maintenance-passively--maintained-yellowgreen.svg) <img src="https://img.shields.io/github/stars/OpenApplyBot/jobs?style=flat-square" alt="GitHub stars" />
 
 Job-data collection and discovery platform with employer career-page scrapers, a normalized job catalog, and search APIs.
 
@@ -34,7 +34,7 @@ Job-data collection and discovery platform with employer career-page scrapers, a
 
 <a href="https://github.com/OpenApplyBot/jobs" target="_blank" rel="noopener noreferrer">Repository</a> · <a href="https://openapplybot.pages.dev" target="_blank" rel="noopener noreferrer">Live site</a>
 
-### <img src="https://raw.githubusercontent.com/omkhalane/eventio/main/apps/web/public/favicon.svg" width="20" height="20" alt="Eventio" /> <a href="https://github.com/omkhalane/eventio" target="_blank" rel="noopener noreferrer">Eventio</a> <img src="https://img.shields.io/badge/Partially%20maintained-yellow?style=flat-square" alt="Partially maintained" /> <img src="https://img.shields.io/github/stars/omkhalane/eventio?style=flat-square" alt="GitHub stars" />
+### <img src="https://raw.githubusercontent.com/omkhalane/eventio/main/apps/web/public/favicon.svg" width="20" height="20" alt="Eventio" /> <a href="https://github.com/omkhalane/eventio" target="_blank" rel="noopener noreferrer">Eventio</a> ![maintenance-status](https://img.shields.io/badge/maintenance-passively--maintained-yellowgreen.svg) <img src="https://img.shields.io/github/stars/omkhalane/eventio?style=flat-square" alt="GitHub stars" />
 
 Developer-event aggregator collecting hackathons, coding contests, hiring challenges, and tech events from 70+ platforms.
 
