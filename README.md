@@ -76,12 +76,6 @@ Only merged pull requests in repositories outside my own account and organizatio
 - <img src="https://raw.githubusercontent.com/primer/octicons/main/icons/git-merge-16.svg" width="18" height="18" alt="Merged" /> <img src="https://img.shields.io/badge/Merged-8250df?style=flat-square" alt="Merged" /> **open-telemetry/opentelemetry-lambda** — <a href="https://github.com/open-telemetry/opentelemetry-lambda/pull/3164" target="_blank" rel="noopener noreferrer">#3164</a> — Added cspell spelling checks to CI and corrected spelling issues.
 - <img src="https://raw.githubusercontent.com/primer/octicons/main/icons/git-merge-16.svg" width="18" height="18" alt="Merged" /> <img src="https://img.shields.io/badge/Merged-8250df?style=flat-square" alt="Merged" /> **commons-app/apps-android-commons** — <a href="https://github.com/commons-app/apps-android-commons/pull/7732" target="_blank" rel="noopener noreferrer">#7732</a> — Replaced upload UI magic numbers with named constants.
 
-## Activity
-
-[![Daily GitHub contributions](https://omkhalane-activity.pages.dev/activity.svg)](https://omkhalane-activity.pages.dev/)
-
-[Open interactive activity calendar ↗](https://omkhalane-activity.pages.dev/)
-
 ## Sponsor
 
 <p align="left">
