@@ -83,7 +83,7 @@ Only merged pull requests in repositories outside my own account and organizatio
 
 ## Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=omkhalane&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity for omkhalane" width="100%" />
+<img src="https://ghchart.rshah.org/409ba5/omkhalane" alt="GitHub contribution activity for omkhalane" width="100%" />
 
 ## Connect
 
