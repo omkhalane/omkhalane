@@ -78,7 +78,11 @@ Only merged pull requests in repositories outside my own account and organizatio
 
 ## Activity
 
-<img src="https://ghchart.rshah.org/409ba5/omkhalane" alt="GitHub contribution activity for omkhalane" width="100%" />
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/omkhalane"><img src="https://ghchart.xqsit94.in/dark:default/omkhalane" alt="Daily GitHub contributions for omkhalane" width="100%" /></a>
+
+## Sponsor
+
+<a target="_blank" rel="noopener noreferrer" href="https://razorpay.me/@omkhalane"><img src="https://img.shields.io/badge/Sponsor%20via-Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white" alt="Sponsor via Razorpay" /></a>
 
 ## Connect
 
