@@ -74,14 +74,9 @@ Selected merged pull requests, ordered by technical impact and scope.
 
 - **[NVIDIA/cudaq-pulse #1750](https://github.com/NVIDIA/cudaq-pulse/pull/1750)** — Validated quantum gate matrix inputs, standardized type errors, and added regression coverage.
 - **[apache/shardingsphere-elasticjob #2997](https://github.com/apache/shardingsphere-elasticjob/pull/2997)** — Fixed PostgreSQL SQL_ASCII tracing truncation with UTF-8 byte-aware handling, regression tests, and documentation updates.
-- **[ScrapeHQ/linkedin #1](https://github.com/ScrapeHQ/linkedin/pull/1)** — Built a LinkedIn jobs extraction Actor with input/output contracts, offline parsing, bounded authorized access, dataset schema, and CI.
-- **[ScrapeHQ/linkedin #4](https://github.com/ScrapeHQ/linkedin/pull/4)** — Added an independent employer job-feed diagnostic for Greenhouse and Ashby, with bounded retries and CSV/JSON output.
 - **[daniel-b92/bruno-vs-code-extension #712](https://github.com/daniel-b92/bruno-vs-code-extension/pull/712)** — Added support for the optional `color` field in YAML environment files with regression tests.
 - **[open-telemetry/opentelemetry-lambda #3165](https://github.com/open-telemetry/opentelemetry-lambda/pull/3165)** — Added Markdown documentation linting to CI and fixed existing lint findings.
 - **[open-telemetry/opentelemetry-lambda #3164](https://github.com/open-telemetry/opentelemetry-lambda/pull/3164)** — Added cspell documentation checks to CI and corrected existing spelling issues.
-- **[ScrapeHQ/linkedin #2](https://github.com/ScrapeHQ/linkedin/pull/2)** — Added automated local acceptance tests, SDK smoke checks, coverage, benchmarks, and source-restriction tests.
-- **[ScrapeHQ/linkedin #3](https://github.com/ScrapeHQ/linkedin/pull/3)** — Added safe live-input handling, clearer diagnostics, regression tests, and Python 3.14 CI.
-- **[ScrapeHQ/linkedin #5](https://github.com/ScrapeHQ/linkedin/pull/5)** — Enforced approved crawler identity consistently and improved employer-board input diagnostics.
 - **[commons-app/apps-android-commons #7733](https://github.com/commons-app/apps-android-commons/pull/7733)** — Replaced media and review magic numbers with named constants and removed corresponding Detekt baseline entries.
 - **[commons-app/apps-android-commons #7732](https://github.com/commons-app/apps-android-commons/pull/7732)** — Replaced upload UI magic numbers with named constants and cleaned up Detekt baseline entries.
 ## Contribution activity
